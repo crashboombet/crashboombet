@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">CrashboomBet</string>
+    <string name="brand_tagline">بیشترین ضرایب • پیش‌بینی زنده • بازی‌های هیجانی</string>
+    <string name="telegram_support_label">پشتیبانی ۲۴ ساعته</string>
+    <string name="nav_home">خانه</string>
+    <string name="nav_crash">انفجار</string>
+    <string name="nav_games">بازی‌ها</string>
+    <string name="nav_football">فوتبال</string>
+    <string name="nav_wallet">کیف پول</string>
+    <string name="deposit_card_number">8761-6693-6311-5894</string>
+    <string name="deposit_card_owner">هاله قنبری کلجاهی</string>
+    <string name="currency_toman">تومان</string>
+    <string name="copied_to_clipboard">کپی شد</string>
+</resources>

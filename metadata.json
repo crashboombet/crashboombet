@@ -1,0 +1,6 @@
+{
+  "name": "CrashboomBet",
+  "description": "پلتفرم مدرن بازی انفجار، پیش‌بینی زنده فوتبال، کیف پول کارت‌به‌کارت و اتصال به وب‌هوک تلگرام",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
